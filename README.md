@@ -17,6 +17,11 @@ Visually impaired individuals face significant challenges in navigating unfamili
 
 ---
 
+## Demo Video
+Watch the full system demo on YouTube:  
+https://[https://youtube.com/shorts/Lp8ukuY090X0?si=4ymODOU-ZtSbExsy](https://youtube.com/shorts/Lp8ukuY09X0?si=4ymODOU-ZtSbExsy)
+
+
 ##System Architecture: 
 Image input → DeepLabV3 Semantic Segmentation → Step Counting → Accuracy Evaluation → Audio/Visual Feedback → Navigation Guidance
 
